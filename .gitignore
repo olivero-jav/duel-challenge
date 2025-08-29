@@ -1,0 +1,38 @@
+# Node.js
+node_modules/
+.env
+npm-debug.log*
+
+# Angular
+/dist/
+/.angular/
+/.cache/
+
+# TypeScript
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Build
+/dist/
+/build/
+
+# Coverage
+coverage/
+
+# Misc
+*.swp
+*.bak
+*.tmp
+*.orig
+*.rej

@@ -1,0 +1,30 @@
+<mat-tab-group animationDuration="0ms">
+  <mat-tab label="Overview">
+    <div class="overview-info" style="padding: 24px;">
+      <h2 style="margin-bottom: 16px;">About the Data</h2>
+      <mat-list>
+        <mat-list-item>
+          <span class="list-label">Users info tab:</span> Here, you can find the details for each user, including their Engagement Scores and Rates..
+        </mat-list-item>
+        <mat-list-item>
+          <span class="list-label">Platform Engagement tab:</span> Here, you can learn which platforms have the most engagement, as shown by a visual graph.
+        </mat-list-item>
+        <mat-list-item>
+          <span class="list-label">Engagement scores:</span> This is a score based off of the likes, comments and shares of a task, based on the impact that the post would have had on a user; likes being worth 1 point, commments being worth 2 points, and shares being worth 3 points.
+        </mat-list-item>
+        <mat-list-item>
+          <span class="list-label">Engagement rates:</span> This is calculated by dividing the total engagement score of a task by how many people it has reached, demonstrating its impact.
+        </mat-list-item>
+        <mat-list-item>
+          <span class="list-label">Sorting:</span> To sort the table by ascending to descending, or descending to ascending values, click any heading. 
+        </mat-list-item>
+      </mat-list>
+    </div>
+  </mat-tab>
+  <mat-tab label="Users info">
+    <app-users-table></app-users-table>
+  </mat-tab>
+  <mat-tab label="Platform Engagement">
+    <app-platform-engagement></app-platform-engagement>
+  </mat-tab>
+</mat-tab-group>
